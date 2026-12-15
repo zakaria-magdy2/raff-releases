@@ -1,2 +1,1 @@
-# raff-releases
-Raff Desktop release artifacts and auto-update feed
+Raff Desktop release artifacts and auto-update feed.
